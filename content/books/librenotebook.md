@@ -15,7 +15,7 @@ links = [
   },
   {
     name = "Free PDF",
-    url = "https://cdn.enochyu.com/LibreNotebook.pdf"
+    url = "https://librenotebook.enochyu.com/LibreNotebook.pdf"
   },
   {
     name = "Source (Git)",

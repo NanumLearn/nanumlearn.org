@@ -26,11 +26,6 @@
   display: none !important;
 }
 
-p, a, ul, li, dl, td, div, h1, h2, h3, h4 {
-  user-select: none;
-  -webkit-user-select: none;
-}
-
 html {
   scroll-behavior: smooth;
   scroll-padding-top: calc(var(--header-h) + 16px);
@@ -71,13 +66,7 @@ a:hover {
   outline-offset: 3px;
 }
 
-::selection {
-  background: color-mix(in srgb, var(--highlight) 22%, transparent);
-}
-
-h1,
-h2,
-h3 {
+h1,h2,h3 {
   font-weight: 700;
   line-height: 1.1;
   letter-spacing: -0.025em;
